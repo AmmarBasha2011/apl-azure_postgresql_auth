@@ -1,20 +1,20 @@
 {
-  "name": "azure_postgresql_auth",
-  "package": "azure-postgresql-auth",
-  "version": "1.0.0",
-  "title": "مكتبة azure_postgresql_auth — مكتبة azure_postgresql_auth للغة APL للغة APL",
-  "description": "مكتبة azure_postgresql_auth للغة APL. كلمات عربية للغة APL تلف حزمة azure_postgresql_auth.",
-  "entry": "azure_postgresql_auth_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "azure-postgresql-auth"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "azure_postgresql_auth"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-azure_postgresql_auth"
+ "name": "azure_postgresql_auth",
+ "package": "azure-postgresql-auth",
+ "version": "1.0.0",
+ "title": "مكتبة azure_postgresql_auth للغة APL",
+ "description": "مكتبة azure_postgresql_auth للغة APL. كلمات عربية للغة APL تلف حزمة azure_postgresql_auth.",
+ "entry": "azure_postgresql_auth_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "azure-postgresql-auth"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "azure_postgresql_auth"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-azure_postgresql_auth"
 }
